@@ -16,7 +16,7 @@ t = 50 # tanulási ráta (learning rate)
 e = math.exp
 
 # =====================================================================
-# 2. FÁZIS: AZ AI TAMÍTÁSA
+# 2. FÁZIS: AZ AI TANÍTÁSA
 # =====================================================================
 
 for i in range(100000):
@@ -39,7 +39,7 @@ for i in range(100000):
     elif L < 0.000002:
         t = 50"""
     
-    if i%1000==0: print(f"Kör {i:3d} | AI Tippje: {y2:.6f} | Hiba (Loss): {L:.8f}")
+    if i%1000==0: print(f"Kör {i:6d} | AI Tippje: {y2:.6f} | Hiba (Loss): {L:.8f}")
 
 
     # --- BACKWARD PASS (visszaterjesztés) - deriválás a láncszabállyal ---
@@ -60,7 +60,7 @@ print("\n--- TANULÁS UTÁNI VÉGEREDMÉNY ---")
 print(f"Végső súly (w): {w:.4f} | Végső torzítás (b): {b:.4f}")
 
 # =====================================================================
-# 2. FÁZIS: AZ AI HASZNÁLATA (Inference)
+# 3. FÁZIS: AZ AI HASZNÁLATA (Inference)
 # =====================================================================
 
 print("\nÜdvözöllek az AI kiértékelő zónájában!")

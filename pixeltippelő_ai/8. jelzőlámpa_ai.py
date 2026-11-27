@@ -20,7 +20,7 @@ t = 15 # tanulási ráta (learning rate) --- legjobb eredmény 16-tal
 e = torch.exp
 
 # =====================================================================
-# 2. FÁZIS: AZ AI TAMÍTÁSA
+# 2. FÁZIS: AZ AI TANÍTÁSA
 # =====================================================================
 
 for i in range(100000):
@@ -35,7 +35,7 @@ for i in range(100000):
     
     L = 1/2*(y2 - y)**2       # költség függvény / kiszámoljuk a veszteséget (loss)
 
-    if i%1000==0: print(f"Kör {i:5d} | Bemenet: [{piros}, {sarga}, {zold}] | AI Tippje: {y2:.6f} | Hiba: {L:.8f}")
+    if i%1000==0: print(f"Kör {i:6d} | Bemenet: [{piros}, {sarga}, {zold}] | AI Tippje: {y2:.6f} | Hiba: {L:.8f}")
 
 
     # --- BACKWARD PASS (visszaterjesztés) - deriválás a láncszabállyal ---
@@ -59,7 +59,7 @@ print("\n--- TANULÁS UTÁNI VÉGEREDMÉNY ---")
 print(f"Végső súlyok -> Piros(w1): {w1.item():.4f} | Sárga(w2): {w2.item():.4f} | Zöld(w3): {w3.item():.4f} | Bias(b): {b.item():.4f}")
 
 # =====================================================================
-# 2. FÁZIS: AZ AI HASZNÁLATA (Inference)
+# 3. FÁZIS: AZ AI HASZNÁLATA (Inference)
 # =====================================================================
 
 print("\nÜdvözöllek a Jelzőlámpa AI kiértékelő zónájában!")

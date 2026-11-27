@@ -13,7 +13,7 @@ t = 50 # tanulási ráta (learning rate)
 e = torch.exp
 
 # =====================================================================
-# 2. FÁZIS: AZ AI TAMÍTÁSA
+# 2. FÁZIS: AZ AI TANÍTÁSA
 # =====================================================================
 
 for i in range(100000):
@@ -28,7 +28,7 @@ for i in range(100000):
     
     L = 1/2*(y2 - y)**2          # költség függvény / kiszámoljuk a veszteséget (loss)
 
-    if i%1000==0: print(f"Kör {i:3d} | AI Tippje: {y2:.6f} | Hiba (Loss): {L:.8f}")
+    if i%1000==0: print(f"Kör {i:6d} | AI Tippje: {y2:.6f} | Hiba (Loss): {L:.8f}")
 
 
     # --- BACKWARD PASS (visszaterjesztés) - deriválás a láncszabállyal ---

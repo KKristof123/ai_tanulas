@@ -36,14 +36,14 @@ for i in range(1000000):
     z = w1 * h1 + w2 * h2 + b
     y2 = 1 / (1 + e(-z))     # ai tippje / sigmoid függvény
     
-    L = 1/2*(y2 - y)**2       # költség függvény / kiszámoljuk a veszteséget (loss)
+    L = 1/2 * (y2 - y)**2     # költség függvény / kiszámoljuk a veszteséget (loss)
 
     #kiiratás
     if i%1000==0: print(f"Kör {i:6d} | Bemenet: [{x1}, {x2}] | AI Tippje: {y2:.6f} | Hiba: {L:.8f}")
 
 
     # --- BACKWARD PASS (visszaterjesztés) - deriválás a láncszabállyal ---
-    L_y2 = 1*(y2 - y)         # a veszteség deriváltja az y2 szerint
+    L_y2 = 1 * (y2 - y)       # a veszteség deriváltja az y2 szerint
     y2_z = y2 * (1 - y2)      # a sigmoid függvény deriváltja a z szerint
 
     z_w1 = h1;      z_w2 = h2;      z_b = 1

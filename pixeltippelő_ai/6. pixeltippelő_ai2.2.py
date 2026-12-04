@@ -31,7 +31,7 @@ for i in range(100000):
 
     y2 = 1 / (1 + e(-z))      # ai tippje / sigmoid függvény
     
-    L = 1/2*(y2 - y)**2       # költség függvény / kiszámoljuk a veszteséget (loss)
+    L = 1/2 * (y2 - y)**2     # költség függvény / kiszámoljuk a veszteséget (loss)
 
     """if L < 0.0000005:
         t = 50
@@ -44,7 +44,7 @@ for i in range(100000):
 
 
     # --- BACKWARD PASS (visszaterjesztés) - deriválás a láncszabállyal ---
-    L_y2 = 1*(y2 - y)         # a veszteség deriváltja az y2 szerint
+    L_y2 = 1 * (y2 - y)       # a veszteség deriváltja az y2 szerint
     y2_z = y2 * (1 - y2)      # a sigmoid függvény deriváltja a z szerint
 
     z_w1 = x1                 # a z deriváltja a w1 szerint

@@ -32,7 +32,7 @@ for i in range(100000):
 
     y2 = 1 / (1 + e(-z))      # ai tippje / sigmoid függvény
     
-    L = 1/2*(y2 - y)**2       # költség függvény / kiszámoljuk a veszteséget (loss)
+    L = 1/2 * (y2 - y)**2     # költség függvény / kiszámoljuk a veszteséget (loss)
 
     """if L < 0.0000005:
         t = 50

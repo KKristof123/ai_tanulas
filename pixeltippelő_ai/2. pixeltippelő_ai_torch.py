@@ -26,7 +26,7 @@ for i in range(100000):
 
     y2 = 1 / (1 + e(-z)) # ai tippje / sigmoid függvény
     
-    L = 1/2*(y2 - y)**2          # költség függvény / kiszámoljuk a veszteséget (loss)
+    L = 1/2 * (y2 - y)**2     # költség függvény / kiszámoljuk a veszteséget (loss)
 
     if i%1000==0: print(f"Kör {i:6d} | AI Tippje: {y2:.6f} | Hiba (Loss): {L:.8f}")
 
@@ -34,7 +34,7 @@ for i in range(100000):
     # --- BACKWARD PASS (visszaterjesztés) - deriválás a láncszabállyal ---
     L.backward() # automatikus deriválás a láncszabállyal
 
-    with torch.no_grad():  # gradiens számítás nélkül
+    with torch.no_grad():    # gradiens számítás nélkül
         # --- OPTIMIZATION (súlyok frissítése a tanulási ráta segítségével) ---
         w -= t * w.grad
         b -= t * b.grad
